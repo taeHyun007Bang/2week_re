@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>Index 화면</title>
+</head>
+<body>
+<button onclick="saveReq()">버튼</button> <!--온클릭을 하면 자바 스크립트 saveReq함수를 작동-->
+    <a href="/board/save">버튼</a>
+</body>
+<script>
+    const saveReq = () => {
+        location.href = "/board/save"; // 해당 주소로 간다는 코드
+    }
+</script>
+</html>
